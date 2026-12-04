@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T01:03:29.000Z",
+  "updatedAt": "2026-12-04T01:19:22.000Z",
   "openCount": 2,
-  "totalCount": 405,
+  "totalCount": 406,
   "positions": [
     {
       "id": "白银-L-20260407214545",
@@ -9309,12 +9309,12 @@
       "initialRiskDist": 2340.0,
       "trailingActive": true,
       "breakEvenMoved": true,
-      "exitReason": null,
-      "status": "open",
-      "exitTime": null,
-      "exitPrice": null,
-      "pnl": null,
-      "pnlPct": null,
+      "exitReason": "trailing_sl",
+      "status": "closed_tp",
+      "exitTime": "2026-12-04 09:19",
+      "exitPrice": 88228.5715,
+      "pnl": 1008.5715,
+      "pnlPct": 1.1564,
       "breakoutConfirm": {
         "breakoutTime": "2026-12-02 10:45:00",
         "breakoutOpen": 85800.0,
@@ -9355,6 +9355,36 @@
         "confirmRule": "15m_kd_cool_hold_body50"
       },
       "trailingActivatedAt": "2026-12-02 21:36"
+    },
+    {
+      "id": "锰硅-S-20261204091921",
+      "symbol": "锰硅",
+      "direction": "short",
+      "signalType": "breakout",
+      "entryTime": "2026-12-04 09:19",
+      "entryPrice": 5826.0,
+      "atr": 19.5714,
+      "stopLoss": 5865.1428,
+      "initialStopLoss": 5865.1428,
+      "takeProfit": 5747.7144,
+      "riskDist": 39.1428,
+      "initialRiskDist": 39.1428,
+      "trailingActive": false,
+      "breakEvenMoved": false,
+      "exitReason": null,
+      "status": "open",
+      "exitTime": null,
+      "exitPrice": null,
+      "pnl": null,
+      "pnlPct": null,
+      "breakoutConfirm": {
+        "breakoutTime": "2026-12-04 09:30:00",
+        "breakoutOpen": 5888.0,
+        "breakoutClose": 5826.0,
+        "triggerLevel": 5857.0,
+        "barsWaited": 0,
+        "confirmRule": "15m_kd_cool_hold_body50"
+      }
     }
   ]
 }

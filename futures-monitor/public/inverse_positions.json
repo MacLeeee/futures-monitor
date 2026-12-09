@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T00:45:25.000Z",
+  "updatedAt": "2026-12-09T01:04:09.000Z",
   "openCount": 2,
-  "totalCount": 259,
+  "totalCount": 260,
   "positions": [
     {
       "id": "INV-铁矿石-L-20260630214637",
@@ -7730,12 +7730,12 @@
       "initialStopLoss": 2586.0,
       "trailingActive": false,
       "breakEvenMoved": false,
-      "status": "open",
-      "exitReason": null,
-      "exitTime": null,
-      "exitPrice": null,
-      "pnl": null,
-      "pnlPct": null,
+      "status": "closed_sl",
+      "exitReason": "inverse_sl",
+      "exitTime": "2026-12-09 09:04",
+      "exitPrice": 2586.0,
+      "pnl": -9.0,
+      "pnlPct": -0.3468,
       "triggerInfo": {
         "originalSignal": "pullback",
         "originalDirection": "short",
@@ -7771,6 +7771,36 @@
         "originalDirection": "short",
         "trigger": "right_side_relaxed",
         "zone": "daily_ema20"
+      }
+    },
+    {
+      "id": "INV-玉米-L-20261209090409",
+      "symbol": "玉米",
+      "direction": "long",
+      "originalDirection": "short",
+      "signalType": "breakout",
+      "source": "inverse",
+      "entryTime": "2026-12-09 09:04",
+      "entryPrice": 2127.0,
+      "atr": 3.7143,
+      "stopLoss": 2119.5714,
+      "takeProfit": 2134.4286,
+      "riskDist": 7.4286,
+      "initialRiskDist": 7.4286,
+      "initialStopLoss": 2119.5714,
+      "trailingActive": false,
+      "breakEvenMoved": false,
+      "status": "open",
+      "exitReason": null,
+      "exitTime": null,
+      "exitPrice": null,
+      "pnl": null,
+      "pnlPct": null,
+      "triggerInfo": {
+        "originalSignal": "breakout",
+        "originalDirection": "short",
+        "macdSign": "negative",
+        "expansionRate": 4.23
       }
     }
   ]

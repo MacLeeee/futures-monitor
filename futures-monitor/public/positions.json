@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T07:04:35.000Z",
+  "updatedAt": "2026-12-23T13:06:28.000Z",
   "openCount": 2,
-  "totalCount": 429,
+  "totalCount": 430,
   "positions": [
     {
       "id": "白银-L-20260407214545",
@@ -9995,12 +9995,12 @@
       "initialRiskDist": 22.9107,
       "trailingActive": false,
       "breakEvenMoved": false,
-      "exitReason": null,
-      "status": "open",
-      "exitTime": null,
-      "exitPrice": null,
-      "pnl": null,
-      "pnlPct": null
+      "exitReason": "initial_sl",
+      "status": "closed_sl",
+      "exitTime": "2026-12-23 21:06",
+      "exitPrice": 1399.4107,
+      "pnl": -22.9107,
+      "pnlPct": -1.6644
     },
     {
       "id": "甲醇-L-20261222230842",
@@ -10023,6 +10023,36 @@
       "exitPrice": null,
       "pnl": null,
       "pnlPct": null
+    },
+    {
+      "id": "热卷-L-20261223210627",
+      "symbol": "热卷",
+      "direction": "long",
+      "signalType": "breakout",
+      "entryTime": "2026-12-23 21:06",
+      "entryPrice": 3134.0,
+      "atr": 7.3571,
+      "stopLoss": 3119.2858,
+      "initialStopLoss": 3119.2858,
+      "takeProfit": 3163.4284,
+      "riskDist": 14.7142,
+      "initialRiskDist": 14.7142,
+      "trailingActive": false,
+      "breakEvenMoved": false,
+      "exitReason": null,
+      "status": "open",
+      "exitTime": null,
+      "exitPrice": null,
+      "pnl": null,
+      "pnlPct": null,
+      "breakoutConfirm": {
+        "breakoutTime": "2026-12-23 21:30:00",
+        "breakoutOpen": 3124.0,
+        "breakoutClose": 3134.0,
+        "triggerLevel": 3129.0,
+        "barsWaited": 0,
+        "confirmRule": "15m_kd_cool_hold_body50"
+      }
     }
   ]
 }
